@@ -1,0 +1,83 @@
+{
+  "@@locale": "es",
+
+  "appTitle": "Cosmic Rush",
+
+  "tapToStart": "TOCA PARA INICIAR",
+
+  "tapToPlayAgain": "TOCA PARA JUGAR DE NUEVO",
+
+  "score": "PUNTOS",
+
+  "distance": "DIST",
+
+  "distanceValue": "{meters}m",
+
+  "multiplier": "MULTI",
+
+  "multiplierValue": "x{value}",
+
+  "combo": "COMBO {count}",
+
+  "runComplete": "CARRERA COMPLETA",
+
+  "bestCombo": "MEJOR COMBO  {count}",
+
+  "distanceStat": "DISTANCIA  {meters}m",
+
+  "modeOneMinute": "1 MIN",
+
+  "modeThreeMinutes": "3 MIN",
+
+  "modeInfinite": "∞",
+
+  "leaderboard": "CLASIFICACIÓN",
+
+  "daily": "DIARIO",
+
+  "weekly": "SEMANAL",
+
+  "allTime": "HISTÓRICO",
+
+  "rank": "POSICIÓN",
+
+  "ghostOvertaken": "¡FANTASMA SUPERADO!",
+
+  "almostTopTen": "¡CASI EN EL TOP 10!",
+
+  "youPassed": "¡SUPERASTE A {name}!",
+
+  "adsMultiplyScore": "MULTIPLICAR PUNTOS x2",
+
+  "adsRecoverCombo": "RECUPERAR COMBO",
+
+  "adsInitialBoost": "IMPULSO INICIAL",
+
+  "retry": "REINTENTAR",
+
+  "settings": "AJUSTES",
+
+  "language": "IDIOMA",
+
+  "sound": "SONIDO",
+
+  "newBestScore": "¡NUEVO RÉCORD!",
+
+  "loading": "CARGANDO...",
+
+  "noConnection": "MODO SIN CONEXIÓN",
+
+  "adsWatchAd": "VER ANUNCIO",
+
+  "adsLoading": "CARGANDO ANUNCIO...",
+
+  "adsNotAvailable": "ANUNCIO NO DISPONIBLE",
+
+  "adsScoreDoubled": "¡PUNTOS DUPLICADOS!",
+
+  "adsComboRecovered": "¡COMBO RECUPERADO!",
+
+  "adsBoosted": "¡IMPULSO ACTIVADO!",
+
+  "adsOr": "o"
+}

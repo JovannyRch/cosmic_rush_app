@@ -1,0 +1,12 @@
+.DS_Store
+.dart_tool/
+.packages
+.pub/
+build/
+lib/firebase_options.dart
+.firebase/
+*.log
+*.js_
+*.js.deps
+*.js.map
+.firebaserc

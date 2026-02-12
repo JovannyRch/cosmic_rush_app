@@ -1,0 +1,141 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "Cosmic Rush",
+  "@appTitle": { "description": "App title" },
+
+  "tapToStart": "TAP TO START",
+  "@tapToStart": { "description": "Prompt to start the game" },
+
+  "tapToPlayAgain": "TAP TO PLAY AGAIN",
+  "@tapToPlayAgain": { "description": "Prompt to play again after game over" },
+
+  "score": "SCORE",
+  "@score": { "description": "Score label" },
+
+  "distance": "DIST",
+  "@distance": { "description": "Distance label" },
+
+  "distanceValue": "{meters}m",
+  "@distanceValue": {
+    "description": "Distance value with unit",
+    "placeholders": { "meters": { "type": "int" } }
+  },
+
+  "multiplier": "MULTI",
+  "@multiplier": { "description": "Multiplier label" },
+
+  "multiplierValue": "x{value}",
+  "@multiplierValue": {
+    "description": "Multiplier value",
+    "placeholders": { "value": { "type": "String" } }
+  },
+
+  "combo": "COMBO {count}",
+  "@combo": {
+    "description": "Combo counter",
+    "placeholders": { "count": { "type": "int" } }
+  },
+
+  "runComplete": "RUN COMPLETE",
+  "@runComplete": { "description": "Game over title" },
+
+  "bestCombo": "BEST COMBO  {count}",
+  "@bestCombo": {
+    "description": "Best combo stat",
+    "placeholders": { "count": { "type": "int" } }
+  },
+
+  "distanceStat": "DISTANCE  {meters}m",
+  "@distanceStat": {
+    "description": "Distance stat on game over screen",
+    "placeholders": { "meters": { "type": "int" } }
+  },
+
+  "modeOneMinute": "1 MIN",
+  "@modeOneMinute": { "description": "1 minute game mode" },
+
+  "modeThreeMinutes": "3 MIN",
+  "@modeThreeMinutes": { "description": "3 minutes game mode" },
+
+  "modeInfinite": "∞",
+  "@modeInfinite": { "description": "Infinite game mode" },
+
+  "leaderboard": "LEADERBOARD",
+  "@leaderboard": { "description": "Leaderboard title" },
+
+  "daily": "DAILY",
+  "@daily": { "description": "Daily leaderboard tab" },
+
+  "weekly": "WEEKLY",
+  "@weekly": { "description": "Weekly leaderboard tab" },
+
+  "allTime": "ALL TIME",
+  "@allTime": { "description": "All time leaderboard tab" },
+
+  "rank": "RANK",
+  "@rank": { "description": "Rank label" },
+
+  "ghostOvertaken": "GHOST PASSED!",
+  "@ghostOvertaken": { "description": "Notification when player overtakes a ghost" },
+
+  "almostTopTen": "ALMOST TOP 10!",
+  "@almostTopTen": { "description": "Notification when close to top 10" },
+
+  "youPassed": "YOU PASSED {name}!",
+  "@youPassed": {
+    "description": "Notification when passing another player",
+    "placeholders": { "name": { "type": "String" } }
+  },
+
+  "adsMultiplyScore": "MULTIPLY SCORE x2",
+  "@adsMultiplyScore": { "description": "Rewarded ad: multiply score" },
+
+  "adsRecoverCombo": "RECOVER COMBO",
+  "@adsRecoverCombo": { "description": "Rewarded ad: recover combo" },
+
+  "adsInitialBoost": "INITIAL BOOST",
+  "@adsInitialBoost": { "description": "Rewarded ad: initial boost" },
+
+  "retry": "RETRY",
+  "@retry": { "description": "Retry button" },
+
+  "settings": "SETTINGS",
+  "@settings": { "description": "Settings title" },
+
+  "language": "LANGUAGE",
+  "@language": { "description": "Language setting" },
+
+  "sound": "SOUND",
+  "@sound": { "description": "Sound setting" },
+
+  "newBestScore": "NEW BEST!",
+  "@newBestScore": { "description": "New best score notification" },
+
+  "loading": "LOADING...",
+  "@loading": { "description": "Loading indicator" },
+
+  "noConnection": "OFFLINE MODE",
+  "@noConnection": { "description": "No internet connection message" },
+
+  "adsWatchAd": "WATCH AD",
+  "@adsWatchAd": { "description": "Watch a rewarded ad button" },
+
+  "adsLoading": "LOADING AD...",
+  "@adsLoading": { "description": "Ad loading state" },
+
+  "adsNotAvailable": "AD NOT AVAILABLE",
+  "@adsNotAvailable": { "description": "Ad not available message" },
+
+  "adsScoreDoubled": "SCORE DOUBLED!",
+  "@adsScoreDoubled": { "description": "Score was doubled via ad" },
+
+  "adsComboRecovered": "COMBO RECOVERED!",
+  "@adsComboRecovered": { "description": "Combo was recovered via ad" },
+
+  "adsBoosted": "BOOSTED!",
+  "@adsBoosted": { "description": "Initial boost applied via ad" },
+
+  "adsOr": "or",
+  "@adsOr": { "description": "Conjunction between score and ad options" }
+}
